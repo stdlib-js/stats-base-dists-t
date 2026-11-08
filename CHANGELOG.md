@@ -4,7 +4,31 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-09-22)
+## Unreleased (2026-11-08)
+
+<section class="features">
+
+### Features
+
+-   [`f24ac29`](https://github.com/stdlib-js/stdlib/commit/f24ac296bb5455bb6d4df9428cc6d513c60be940) - add C implementation for `stats/base/dists/t/cdf` [(#14693)](https://github.com/stdlib-js/stdlib/pull/14693)
+-   [`b36d46a`](https://github.com/stdlib-js/stdlib/commit/b36d46acd2de78ad455c8691056d9a02c9f949a1) - add C implementation for `stats/base/dists/t/logcdf` [(#14694)](https://github.com/stdlib-js/stdlib/pull/14694)
+-   [`9a6a4a1`](https://github.com/stdlib-js/stdlib/commit/9a6a4a1eab8d79aa9aae1aaab3ef34cacff7d525) - add C implementation for `stats/base/dists/t/quantile` [(#15411)](https://github.com/stdlib-js/stdlib/pull/15411)
+
+</section>
+
+<!-- /.features -->
+
+<section class="issues">
+
+### Closed Issues
+
+A total of 2 issues were closed in this release:
+
+[#3869](https://github.com/stdlib-js/stdlib/issues/3869), [#3872](https://github.com/stdlib-js/stdlib/issues/3872)
+
+</section>
+
+<!-- /.issues -->
 
 <section class="commits">
 
@@ -12,6 +36,13 @@
 
 <details>
 
+-   [`f24ac29`](https://github.com/stdlib-js/stdlib/commit/f24ac296bb5455bb6d4df9428cc6d513c60be940) - **feat:** add C implementation for `stats/base/dists/t/cdf` [(#14693)](https://github.com/stdlib-js/stdlib/pull/14693) _(by Philipp Burckhardt, Karan Anand)_
+-   [`e2a77ec`](https://github.com/stdlib-js/stdlib/commit/e2a77ec64c3b817185334570f41dfc68a5a75a50) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`aeda4fa`](https://github.com/stdlib-js/stdlib/commit/aeda4fabdcb6a4407ba3aec7daff29f353f38a7a) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`9887634`](https://github.com/stdlib-js/stdlib/commit/9887634382842e16d59663d59739c516e3a446cf) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
+-   [`8c87ef1`](https://github.com/stdlib-js/stdlib/commit/8c87ef14112c309a4e73a4719a420a08467cd371) - **test:** migrate `stats/base/dists/t/variance` to ULP-based assertions [(#16020)](https://github.com/stdlib-js/stdlib/pull/16020) _(by Athan Reines)_
+-   [`b36d46a`](https://github.com/stdlib-js/stdlib/commit/b36d46acd2de78ad455c8691056d9a02c9f949a1) - **feat:** add C implementation for `stats/base/dists/t/logcdf` [(#14694)](https://github.com/stdlib-js/stdlib/pull/14694) _(by Philipp Burckhardt, Karan Anand)_
+-   [`9a6a4a1`](https://github.com/stdlib-js/stdlib/commit/9a6a4a1eab8d79aa9aae1aaab3ef34cacff7d525) - **feat:** add C implementation for `stats/base/dists/t/quantile` [(#15411)](https://github.com/stdlib-js/stdlib/pull/15411) _(by Philipp Burckhardt, Karan Anand)_
 -   [`d3eaad3`](https://github.com/stdlib-js/stdlib/commit/d3eaad35f633c731ce8112190d74bb2a7577e1e8) - **chore:** clean-up [(#15039)](https://github.com/stdlib-js/stdlib/pull/15039) _(by Philipp Burckhardt, Athan Reines)_
 -   [`42d3459`](https://github.com/stdlib-js/stdlib/commit/42d345944ad067d4b9db02cc05b6adb2f232b635) - **style:** add missing spaces [(#15143)](https://github.com/stdlib-js/stdlib/pull/15143) _(by Philipp Burckhardt)_
 -   [`f9a255c`](https://github.com/stdlib-js/stdlib/commit/f9a255c1b848c5cc2a5b2dd96a3c2d5f9dc90cf2) - **test:** migrate `stats/base/dists/t/cdf` to ULP-based assertions [(#15135)](https://github.com/stdlib-js/stdlib/pull/15135) _(by Aryan kumar)_
@@ -41,10 +72,11 @@
 
 ### Contributors
 
-A total of 5 people contributed to this release. Thank you to the following contributors:
+A total of 6 people contributed to this release. Thank you to the following contributors:
 
 -   Aryan kumar
 -   Athan Reines
+-   Karan Anand
 -   Om-A-osc
 -   Philipp Burckhardt
 -   anee3
