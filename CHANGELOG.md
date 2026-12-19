@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-08)
+## Unreleased (2026-12-19)
 
 <section class="features">
 
@@ -36,6 +36,11 @@ A total of 2 issues were closed in this release:
 
 <details>
 
+-   [`619e10f`](https://github.com/stdlib-js/stdlib/commit/619e10f86813acacefc5467d10e3c6be2bb8d521) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`75382b3`](https://github.com/stdlib-js/stdlib/commit/75382b370f012e8d083292e07a4942eb865f6c0d) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`9c3df39`](https://github.com/stdlib-js/stdlib/commit/9c3df39b538b735a156713bf842b66e30c9fc353) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
+-   [`8cadd91`](https://github.com/stdlib-js/stdlib/commit/8cadd9120e0e86cf864717a3be16a999e743ec88) - **docs:** fix README equation in `stats/base/dists/t/kurtosis` [(#16227)](https://github.com/stdlib-js/stdlib/pull/16227) _(by Prashant Kumar Yadav)_
+-   [`bacda0a`](https://github.com/stdlib-js/stdlib/commit/bacda0ae9ed5d1458d5f178be770f5148f0171a5) - **refactor:** use `constants/float64/nan` in `stats/base/dists/t/mean` [(#16855)](https://github.com/stdlib-js/stdlib/pull/16855) _(by Kartik)_
 -   [`f24ac29`](https://github.com/stdlib-js/stdlib/commit/f24ac296bb5455bb6d4df9428cc6d513c60be940) - **feat:** add C implementation for `stats/base/dists/t/cdf` [(#14693)](https://github.com/stdlib-js/stdlib/pull/14693) _(by Philipp Burckhardt, Karan Anand)_
 -   [`e2a77ec`](https://github.com/stdlib-js/stdlib/commit/e2a77ec64c3b817185334570f41dfc68a5a75a50) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`aeda4fa`](https://github.com/stdlib-js/stdlib/commit/aeda4fabdcb6a4407ba3aec7daff29f353f38a7a) - **docs:** update Markdown equation elements _(by stdlib-bot)_
@@ -72,13 +77,15 @@ A total of 2 issues were closed in this release:
 
 ### Contributors
 
-A total of 6 people contributed to this release. Thank you to the following contributors:
+A total of 8 people contributed to this release. Thank you to the following contributors:
 
 -   Aryan kumar
 -   Athan Reines
 -   Karan Anand
+-   Kartik
 -   Om-A-osc
 -   Philipp Burckhardt
+-   Prashant Kumar Yadav
 -   anee3
 
 </section>
